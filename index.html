@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Najima Shaikh, a computer science student and aspiring frontend developer.">
+  <title>Najima Shaikh | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">NS<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li><li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li>
+        <li><a class="nav-contact" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR OPPORTUNITIES</p>
+          <h1>Hi, I'm <span>Najima</span>.<br>I build for the web.</h1>
+          <p class="hero-intro">I'm a computer science student and aspiring developer who enjoys creating clean, responsive and user-friendly digital experiences.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+            <a class="button button-secondary" href="#contact">Let's connect</a>
+          </div>
+          <div class="hero-meta"><span>HTML · CSS · JavaScript · React</span><span>Based in India</span></div>
+        </div>
+        <div class="hero-art reveal" aria-label="Decorative code illustration">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="code-card">
+            <div class="code-top"><i></i><i></i><i></i><span>developer.js</span></div>
+            <div class="code-lines">
+              <p><b>01</b> <span class="pink">const</span> developer = {</p>
+              <p><b>02</b> &nbsp; name: <span class="green">'Najima'</span>,</p>
+              <p><b>03</b> &nbsp; passion: <span class="green">'web'</span>,</p>
+              <p><b>04</b> &nbsp; learning: <span class="green">'always'</span></p>
+              <p><b>05</b> };</p>
+              <p class="code-comment">// turning ideas into interfaces ✦</p>
+            </div>
+          </div>
+          <div class="floating-tag tag-one">✳ Creative</div>
+          <div class="floating-tag tag-two">{"</>"} Developer</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container two-column">
+        <div class="section-heading reveal"><p class="eyebrow">01 / ABOUT ME</p><h2>Curious mind.<br><span>Creative builder.</span></h2></div>
+        <div class="about-content reveal">
+          <p class="large-copy">I’m Najima Shaikh, a Bachelor of Computer Science student passionate about web development and technology.</p>
+          <p>I enjoy learning how ideas become useful digital products. I’m building my skills in frontend development and exploring how to create accessible, responsive websites with thoughtful user experiences.</p>
+          <div class="info-grid">
+            <div><span class="info-label">EDUCATION</span><strong>Bachelor of Computer Science</strong></div>
+            <div><span class="info-label">FOCUS</span><strong>Frontend & Full Stack Development</strong></div>
+            <div><span class="info-label">CURRENTLY</span><strong>Learning and building projects</strong></div>
+            <div><span class="info-label">LOCATION</span><strong>Maharashtra, India</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading centered reveal"><p class="eyebrow">02 / MY TOOLKIT</p><h2>Skills I'm growing</h2><p>Tools and technologies I use to bring ideas to life.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card reveal"><div class="skill-icon">⌘</div><h3>HTML5</h3><p>Semantic structure and accessible page content.</p></article>
+          <article class="skill-card reveal"><div class="skill-icon">✳</div><h3>CSS3</h3><p>Responsive layouts, Flexbox, Grid and animation.</p></article>
+          <article class="skill-card reveal"><div class="skill-icon">JS</div><h3>JavaScript</h3><p>Interactive experiences and dynamic functionality.</p></article>
+          <article class="skill-card reveal"><div class="skill-icon">▦</div><h3>Bootstrap</h3><p>Building responsive interfaces efficiently.</p></article>
+          <article class="skill-card reveal"><div class="skill-icon">⚛</div><h3>React</h3><p>Learning component-based user interfaces.</p></article>
+          <article class="skill-card reveal"><div class="skill-icon">⑂</div><h3>Git & GitHub</h3><p>Version control and sharing project code.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">03 / SELECTED WORK</p><h2>Projects in progress<span>.</span></h2><p>A few examples of what I've been learning and building.</p></div>
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-visual house-visual"><div class="house-window"></div><div class="house-roof"></div><div class="house-base"></div><span>ML / PYTHON</span></div>
+            <div class="project-info"><div class="project-kicker">01 — MACHINE LEARNING</div><h3>House Price Prediction</h3><p>A machine learning project that estimates house prices from property and neighbourhood features.</p><div class="tags"><span>Python</span><span>Scikit-learn</span><span>Jupyter</span></div></div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-visual portfolio-visual"><div class="mini-browser"><div></div><div></div><div></div><strong>My Portfolio</strong><small>Design · Build · Share</small></div><span>WEB DEVELOPMENT</span></div>
+            <div class="project-info"><div class="project-kicker">02 — FRONTEND DEVELOPMENT</div><h3>Personal Portfolio Website</h3><p>A responsive portfolio website presenting my introduction, skills, project work and contact information.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+          </article>
+        </div>
+        <p class="project-note">Project links can be added here after you publish each project on GitHub.</p>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="section-heading reveal"><p class="eyebrow">04 / GET IN TOUCH</p><h2>Have an idea?<br><span>Let's talk.</span></h2><p>I'm open to learning opportunities, collaborations and internships. Send me a message.</p>
+          <a class="email-link" href="mailto:najimashaikhofficial1@gmail.com">najimashaikhofficial1@gmail.com ↗</a>
+        </div>
+        <form class="contact-form reveal" id="contactForm">
+          <label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Enter your name" required>
+          <label for="email">Your email</label><input id="email" name="email" type="email" placeholder="name@example.com" required>
+          <label for="message">Your message</label><textarea id="message" name="message" rows="5" placeholder="Tell me about your idea..." required></textarea>
+          <button class="button button-primary submit-button" type="submit">Send message <span>↗</span></button>
+          <p class="form-note" id="formNote" aria-live="polite">This form opens your email app to send the message.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="logo" href="#home">NS<span>.</span></a><p>Designed & built by Najima Shaikh · 2026</p><a href="#home">Back to top ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
